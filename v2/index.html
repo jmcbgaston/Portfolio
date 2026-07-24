@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="utf-8" />
+	<meta name="viewport" content="width=device-width, initial-scale=1" />
+	<title>José Gaston — Software Engineer</title>
+	<meta name="description" content="Portfolio of José Gaston, software engineer." />
+	<link rel="icon" type="image/jpg" href="../images/avatar.jpg" />
+	<link rel="preconnect" href="https://fonts.googleapis.com" />
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+	<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet" />
+	<link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+
+	<a class="skip-link" href="#main">Skip to content</a>
+
+	<header class="site-header" id="top">
+		<div class="wrap site-header__inner">
+			<a class="brand" href="#top">JG<span class="brand__dot">.</span></a>
+
+			<button class="nav-toggle" id="nav-toggle" aria-expanded="false" aria-controls="primary-nav">
+				<span class="sr-only">Menu</span>
+				<span class="nav-toggle__bar"></span>
+				<span class="nav-toggle__bar"></span>
+				<span class="nav-toggle__bar"></span>
+			</button>
+
+			<nav class="nav" id="primary-nav">
+				<ul>
+					<li><a href="#about" class="nav-link">About</a></li>
+					<li><a href="#skills" class="nav-link">Skills</a></li>
+					<li><a href="#projects" class="nav-link">Projects</a></li>
+					<li><a href="#contact" class="nav-link">Contact</a></li>
+					<li><a href="../Jose_Gaston_Software_Engineer_Resume.pdf" class="nav-link nav-link--cta" target="_blank" rel="noopener">Resume</a></li>
+				</ul>
+			</nav>
+		</div>
+	</header>
+
+	<main id="main">
+
+		<!-- Hero -->
+		<section class="hero wrap" id="hero">
+			<div class="hero__text">
+				<p class="eyebrow">Hi, I'm</p>
+				<h1>José Gaston</h1>
+				<p class="hero__tagline">
+					<!-- TODO(José): swap for a current one-line tagline, e.g. "Full-stack engineer building fast, accessible web apps." -->
+					<span class="placeholder-pill">placeholder</span>
+					Full-stack software engineer.
+				</p>
+				<div class="hero__actions">
+					<a class="btn btn--primary" href="#contact">Get in touch</a>
+					<a class="btn btn--ghost" href="../Jose_Gaston_Software_Engineer_Resume.pdf" target="_blank" rel="noopener">Download résumé</a>
+				</div>
+			</div>
+			<div class="hero__media">
+				<img src="../images/avatar.jpg" alt="Photo of José Gaston" width="280" height="280" />
+			</div>
+		</section>
+
+		<!-- About -->
+		<section class="section" id="about">
+			<div class="wrap">
+				<h2 class="section__title">About me <span class="placeholder-pill">placeholder</span></h2>
+				<!-- TODO(José): replace this paragraph with your current 2-4 sentence bio. -->
+				<p class="section__lede">
+					[Placeholder bio — replace with a couple of sentences about who you are today: your
+					background, what kind of engineering you focus on now, and what you're looking for.
+					The old bio talked about your move from Negros Occidental to San Francisco and your
+					App Academy bootcamp in 2020 — feel free to keep, trim, or drop that origin story
+					and fold in anything since, like your time at breathing.ai and Flow.]
+				</p>
+			</div>
+		</section>
+
+		<!-- Skills -->
+		<section class="section section--alt" id="skills">
+			<div class="wrap">
+				<h2 class="section__title">Skills &amp; tools <span class="placeholder-pill">placeholder</span></h2>
+				<p class="section__lede">
+					<!-- TODO(José): replace the categories/pills below with your real, current stack. -->
+					[Placeholder — group your real skills into categories like the ones below, then
+					replace each pill with an actual skill.]
+				</p>
+
+				<div class="skills-grid">
+					<div class="skill-group">
+						<h3>Languages</h3>
+						<ul class="pill-list">
+							<li class="pill">Skill</li>
+							<li class="pill">Skill</li>
+							<li class="pill">Skill</li>
+						</ul>
+					</div>
+					<div class="skill-group">
+						<h3>Frameworks &amp; libraries</h3>
+						<ul class="pill-list">
+							<li class="pill">Skill</li>
+							<li class="pill">Skill</li>
+							<li class="pill">Skill</li>
+							<li class="pill">Skill</li>
+						</ul>
+					</div>
+					<div class="skill-group">
+						<h3>Tools &amp; platforms</h3>
+						<ul class="pill-list">
+							<li class="pill">Skill</li>
+							<li class="pill">Skill</li>
+							<li class="pill">Skill</li>
+						</ul>
+					</div>
+				</div>
+			</div>
+		</section>
+
+		<!-- Projects -->
+		<section class="section" id="projects">
+			<div class="wrap">
+				<h2 class="section__title">Projects <span class="placeholder-pill">placeholder</span></h2>
+				<p class="section__lede">
+					<!-- TODO(José): swap these three cards for real projects (title, description, links, thumbnail). -->
+					[Placeholder — the three cards below are structural examples. Replace the title,
+					description, and links on each with a real project. The old site's Heroku demo
+					links (AllMyVeryBestRecipes, Mama's Helper) are almost certainly dead since Heroku
+					dropped its free tier in 2022 — worth re-deploying those or swapping in newer work.]
+				</p>
+
+				<div class="project-grid">
+
+					<article class="project-card">
+						<div class="project-card__thumb project-card__thumb--1" aria-hidden="true"></div>
+						<div class="project-card__body">
+							<h3>Project name</h3>
+							<p>One or two sentences on what this project does, the problem it solves, and the stack it uses.</p>
+							<div class="project-card__links">
+								<a class="btn btn--small" href="#">Live demo</a>
+								<a class="btn btn--small btn--ghost" href="#">Source</a>
+							</div>
+						</div>
+					</article>
+
+					<article class="project-card">
+						<div class="project-card__thumb project-card__thumb--2" aria-hidden="true"></div>
+						<div class="project-card__body">
+							<h3>Project name</h3>
+							<p>One or two sentences on what this project does, the problem it solves, and the stack it uses.</p>
+							<div class="project-card__links">
+								<a class="btn btn--small" href="#">Live demo</a>
+								<a class="btn btn--small btn--ghost" href="#">Source</a>
+							</div>
+						</div>
+					</article>
+
+					<article class="project-card">
+						<div class="project-card__thumb project-card__thumb--3" aria-hidden="true"></div>
+						<div class="project-card__body">
+							<h3>Project name</h3>
+							<p>One or two sentences on what this project does, the problem it solves, and the stack it uses.</p>
+							<div class="project-card__links">
+								<a class="btn btn--small" href="#">Live demo</a>
+								<a class="btn btn--small btn--ghost" href="#">Source</a>
+							</div>
+						</div>
+					</article>
+
+				</div>
+			</div>
+		</section>
+
+		<!-- Contact -->
+		<section class="section section--alt" id="contact">
+			<div class="wrap">
+				<h2 class="section__title">Get in touch</h2>
+				<p class="section__lede">Reach out by email, phone, or find me on these platforms.</p>
+
+				<div class="contact-grid">
+					<a class="contact-card" href="mailto:jmcbgaston@gmail.com">
+						<span class="contact-card__label">Email</span>
+						<span class="contact-card__value">jmcbgaston@gmail.com</span>
+					</a>
+					<a class="contact-card" href="tel:+16099010642">
+						<span class="contact-card__label">Phone</span>
+						<span class="contact-card__value">+1 (609) 901-0642</span>
+					</a>
+					<a class="contact-card" href="https://www.linkedin.com/in/jose-maria-canuto-b-gaston-904411115/" target="_blank" rel="noopener">
+						<span class="contact-card__label">LinkedIn</span>
+						<span class="contact-card__value">jose-maria-canuto-b-gaston</span>
+					</a>
+					<a class="contact-card" href="https://github.com/jmcbgaston" target="_blank" rel="noopener">
+						<span class="contact-card__label">GitHub</span>
+						<span class="contact-card__value">@jmcbgaston</span>
+					</a>
+					<a class="contact-card" href="https://angel.co/u/jmcbgaston" target="_blank" rel="noopener">
+						<span class="contact-card__label">AngelList</span>
+						<span class="contact-card__value">@jmcbgaston</span>
+					</a>
+				</div>
+			</div>
+		</section>
+
+	</main>
+
+	<footer class="site-footer">
+		<div class="wrap site-footer__inner">
+			<p>&copy; <span id="year"></span> José Gaston. Built with plain HTML, CSS &amp; JS — no build step.</p>
+			<a href="#top">Back to top ↑</a>
+		</div>
+	</footer>
+
+	<script src="js/main.js"></script>
+</body>
+</html>

@@ -6,6 +6,35 @@
 -->
 <html>
 	<head profile="http://www.w3.org/2005/10/profile">
+		<!--
+			Feature flag: ?ff-new-portfolio=1 opts into the v2/ rebuild and remembers the
+			choice in localStorage; ?ff-new-portfolio=0 opts back out. Everyone else keeps
+			seeing this legacy page unchanged. This is a mock/manual flag (no flag service),
+			meant to be removed once v2/ is promoted to the site root.
+		-->
+		<script>
+			(function () {
+				try {
+					var FLAG = 'ff-new-portfolio';
+					var params = new URLSearchParams(window.location.search);
+
+					if (params.has(FLAG)) {
+						if (params.get(FLAG) === '1') {
+							window.localStorage.setItem(FLAG, '1');
+						} else if (params.get(FLAG) === '0') {
+							window.localStorage.removeItem(FLAG);
+						}
+					}
+
+					if (window.localStorage.getItem(FLAG) === '1') {
+						window.location.replace('v2/');
+					}
+				} catch (e) {
+					// localStorage unavailable (e.g. private browsing) - fall back to legacy site.
+				}
+			})();
+		</script>
+
 		<link rel="icon" 
 			  type="image/jpg" 
 			  href="images/avatar.jpg">
