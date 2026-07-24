@@ -31,19 +31,35 @@
 	}
 
 	// Highlight the nav link for the section currently in view.
-	var sections = document.querySelectorAll('main [id]');
+	var sections = Array.prototype.slice.call(document.querySelectorAll('main [id]'));
 	var navLinks = document.querySelectorAll('.nav-link[href^="#"]');
+	var header = document.querySelector('.site-header');
 
-	if (sections.length && navLinks.length && 'IntersectionObserver' in window) {
-		var observer = new IntersectionObserver(function (entries) {
-			entries.forEach(function (entry) {
-				if (!entry.isIntersecting) return;
-				navLinks.forEach(function (link) {
-					link.classList.toggle('is-active', link.getAttribute('href') === '#' + entry.target.id);
-				});
+	if (sections.length && navLinks.length) {
+		var ticking = false;
+
+		var setActive = function () {
+			var headerH = header ? header.offsetHeight : 0;
+			var atBottom = window.scrollY + window.innerHeight >= document.documentElement.scrollHeight - 2;
+
+			var current = null;
+			sections.forEach(function (section) {
+				if (atBottom || section.getBoundingClientRect().top <= headerH + 8) current = section;
 			});
-		}, { rootMargin: '-45% 0px -50% 0px' });
 
-		sections.forEach(function (section) { observer.observe(section); });
+			navLinks.forEach(function (link) {
+				link.classList.toggle('is-active', !!current && link.getAttribute('href') === '#' + current.id);
+			});
+
+			ticking = false;
+		};
+
+		window.addEventListener('scroll', function () {
+			if (ticking) return;
+			ticking = true;
+			window.requestAnimationFrame(setActive);
+		}, { passive: true });
+
+		setActive();
 	}
 })();
